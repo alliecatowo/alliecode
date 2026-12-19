@@ -1,8 +1,25 @@
+<div align="center">
+
 # AllieCode
 
-[![CI](https://github.com/alliecatowo/alliecode/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/alliecode/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/alliecatowo/alliecode)](https://github.com/alliecatowo/alliecode/releases) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) [![Homebrew](https://img.shields.io/badge/homebrew-alliecatowo%2Ftap-orange)](https://github.com/alliecatowo/homebrew-tap/blob/main/Formula/alliecode.rb)
-
 **Open-source, model-agnostic AI coding agent.**
+
+[![CI](https://github.com/alliecatowo/alliecode/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/alliecode/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/alliecatowo/alliecode)](https://github.com/alliecatowo/alliecode/releases)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Homebrew](https://img.shields.io/badge/homebrew-alliecatowo%2Ftap-orange)](https://github.com/alliecatowo/homebrew-tap/blob/main/Formula/alliecode.rb)
+
+<br />
+
+<img src="docs/media/hero.webp" alt="AllieCode — open-source, model-agnostic AI coding agent" width="760" />
+
+<br />
+
+[Why AllieCode?](#why-alliecode) · [Install](#install) · [Quick Start](#quick-start) · [Configuration](#configuration) · [Tools](#tools) · [Architecture](#architecture) · [Development](#development)
+
+</div>
+
+---
 
 AllieCode works with any LLM provider — Anthropic, OpenAI, Google, Mistral, Ollama, and any OpenAI-compatible API. Local-first: works with Ollama out of the box, no account needed.
 
